@@ -1,0 +1,102 @@
+name: '&#1B92F1Х&#199AF2о&#17A1F3л&#15A9F4о&#13B0F5д&#11B8F6н&#0FC0F7ы&#0CC7F9й &#0ACFFAс&#08D7FBн&#06DEFCе&#04E6FDж&#02EDFEо&#00F5FFк'
+lore:
+- §7
+- §fПри §eпопадании§f в цель
+- §bзамораживает§f её
+- §7
+material: SNOWBALL
+glow: true
+disableStack: false
+keepItemOnDeath: true
+canBeUsedOnlyByTheOwner: false
+storeItemInfo: false
+unbreakable: false
+usage: 1
+usageLimit: -1
+cancelEventIfNoPerm: false
+cancelEventIfNotOwner: false
+disabledWorlds: []
+recognitions: []
+config_5: true
+config_update: true
+onlyOwnerBlackListedActivators: []
+dropFeatures:
+  glowDrop: false
+  glowDropColor: WHITE
+  displayNameDrop: false
+hiders:
+  hideEnchantments: false
+  hideUnbreakable: false
+  hideAttributes: false
+  hidePotionEffects: false
+  hideUsage: true
+  hideDestroys: false
+  hidePlacedOn: false
+enchantments: {}
+giveFirstJoinFeatures:
+  giveFirstJoin: false
+  giveFirstJoinAmount: 1
+  giveFirstJoinSlot: 0
+restrictions:
+  cancel-item-drop: true
+  cancel-item-place: true
+  cancel-item-craft: true
+variables: {}
+displayConditions:
+  playerConditions: {}
+  worldConditions: {}
+  itemConditions: {}
+  placeholdersConditions: {}
+  enableFeature: false
+attributes: {}
+activators:
+  activator1:
+    name: '&eActivator'
+    option: PROJECTILE_HIT_PLAYER
+    usageModification: 0
+    cancelEvent: false
+    noActivatorRunIfTheEventIsCancelled: false
+    silenceOutput: false
+    autoUpdateItem: false
+    updateName: true
+    updateLore: true
+    updateDurability: false
+    updateAttributes: false
+    updateEnchants: false
+    updateCustomModelData: false
+    cooldownFeatures:
+      cooldown: 0
+      isCooldownInTicks: false
+      cooldownMsg: '&cYou are in cooldown ! &7(&e%time_H%&6H &e%time_M%&6M &e%time_S%&6S&7)'
+      displayCooldownMessage: true
+      cancelEventIfInCooldown: false
+      pauseWhenOffline: false
+      pausePlaceholdersConditions: {}
+    globalCooldownFeatures:
+      cooldown: 0
+      isCooldownInTicks: false
+      cooldownMsg: '&cYou are in cooldown ! &7(&e%time_H%&6H &e%time_M%&6M &e%time_S%&6S&7)'
+      displayCooldownMessage: true
+      cancelEventIfInCooldown: false
+      pauseWhenOffline: false
+      pausePlaceholdersConditions: {}
+    otherEICooldowns: {}
+    requiredItems: {}
+    requiredExecutableItems: {}
+    requiredMagics: {}
+    detailedSlots: []
+    playerCommands:
+    - DELAY 15
+    playerConditions: {}
+    worldConditions: {}
+    itemConditions: {}
+    customConditions: {}
+    placeholdersConditions: {}
+    mustBeAProjectileLaunchWithTheSameEI: true
+    targetCommands:
+    - SENDMESSAGE &fВы были &bзаморожены&f на &c15 сек
+    - effect give %target% minecraft:slowness 15 15
+    - execute at %target% run particle crit ~ ~ ~ .5 .5 .5 0 20
+    - effect give %target% minecraft:slowness 2 15 5
+    targetConditions: {}
+    variablesModification: {}
